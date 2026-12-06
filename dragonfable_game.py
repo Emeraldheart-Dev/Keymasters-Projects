@@ -13,7 +13,7 @@ class DragonFableArchipelagoOptions:
     dragonfable_own_dragon_amulet: OwnDragonAmulet
 
 class DragonfableGame(Game):
-    name = "DRAGONFABLE"
+    name = "DragonFable"
     platform = KeymastersKeepGamePlatforms.PC
     platforms_other = [
         KeymastersKeepGamePlatforms.AND
