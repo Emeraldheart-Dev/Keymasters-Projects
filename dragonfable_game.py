@@ -168,6 +168,7 @@ class DragonfableGame(Game):
         "Yix",
         "Tomix",
         "Yolande",
+        "True Mortal",
         ]
     
     #List of Areas that offer Quests
@@ -187,7 +188,6 @@ class DragonfableGame(Game):
         "Warlic's Tent",
         "The Locker",
         "Popsprocket",
-        "Braughlmurk Cape",
         "Sunbreeze Grove",
         "Altrea"
         ]
@@ -221,12 +221,25 @@ class DragonfableGame(Game):
         "Surewould Forest - Forrest Path",
         "Surewould Forest - Sneevil Box Fort",
         "Surewould Forest - Mill",
+        "Braughlmurk Cape - Braughlmurk Tower",
+        "Braughlmurk Cape - Braughlmurk Crypt",
+        "Oaklore Keep - Return to the Intro",
+        "Oaklore Keep - Oaklore Forest",
+        "Amityvale - Pumpkin Patch",
+        "Amityvale - Haunted Hedgemaze",
+        "Amityvale - Well",
+        "Amityvale - Haunted House",
+        "Amityvale - Crystal Clear Lake",
+        "Amityvale - Yaga Stone Circle",
+        "Amityvale - The Vampire Tower"        
         ]
     @functools.cached_property
     def DA_dungeon(self) -> list[str]:
             return[
                 "Warlic Tent - Floating Island Cave",
                 "Surewould Forest - Barrier Cave",
+                "Falconreach Cliff Portal - The Frozen Cave",
+                "Falconreach Cliff Portal - The Pyramid",
         ]
     @property
     def include_dragon_dungeons(self) -> bool:
@@ -246,6 +259,7 @@ class DragonfableGame(Game):
         "Riverine Keep - 100 Room Dungeon",
         "The Ruins of Sil",
         "Lymcrest - The Lymcrest Labyrinth",
+        "The Doomwood - Red Riding Hood Forest"
         ]
     
     #List of Book 1 & 2 Classes
