@@ -62,7 +62,7 @@ class DragonfableGame(Game):
                 weight = 3,
             ),
             GameObjectiveTemplate(
-                label = "Complete DUNGEON",
+                label = "Complete DUNGEON dungeon",
                 data = {
                     "DUNGEON": (self.dungeons, 1)
                 },
@@ -312,7 +312,7 @@ class DragonfableGame(Game):
 
 class OwnDragonAmulet(Toggle):
      """
-     Indicates whether you owns a Dragon Amulet
+     Indicates whether you own a Dragon Amulet
      """
      display_name = "Own Dragon Amulet"
 class SeasonalEventEnabled(Toggle):
